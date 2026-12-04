@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080c12">
+  <meta name="description" content="Disha Soni's chess arena">
+  <title>Disha's Chess Arena</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="../">DISHA<span>.DEV</span></a>
+      <span class="status"><i></i> CHESS ARENA / ONLINE</span>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">SIDE QUEST // 001</p>
+      <h1>CHESS <span>ARENA</span></h1>
+      <p class="sub">Take a break from building. Think ahead, make your move.</p>
+    </section>
+
+    <section class="game-layout">
+      <div class="board-wrap">
+        <div class="board-heading">
+          <span id="turn-label">WHITE TO MOVE</span>
+          <span id="game-state" class="game-state">READY</span>
+        </div>
+        <div id="board" class="board" role="group" aria-label="Chess board"></div>
+        <div class="board-footer">
+          <span>WHITE <b id="white-clock">10:00</b></span>
+          <span>BLACK <b id="black-clock">10:00</b></span>
+        </div>
+      </div>
+
+      <aside class="panel">
+        <div class="panel-block">
+          <p class="eyebrow">GAME MODE</p>
+          <label class="select-label" for="mode">Opponent</label>
+          <select id="mode">
+            <option value="computer">Vs computer (random legal moves)</option>
+            <option value="local">Local two-player</option>
+          </select>
+        </div>
+
+        <div class="panel-block">
+          <p class="eyebrow">CONTROLS</p>
+          <button id="new-game" class="primary">NEW GAME</button>
+          <button id="undo" class="secondary">UNDO MOVE</button>
+          <button id="flip" class="secondary">FLIP BOARD</button>
+        </div>
+
+        <div class="panel-block">
+          <p class="eyebrow">MOVE LOG</p>
+          <ol id="move-list" class="move-list"><li class="empty">Moves will appear here.</li></ol>
+        </div>
+
+        <p class="note">Rules and legal moves are handled by chess.js. The computer opponent currently selects a random legal move; it is a lightweight starter, not a strong chess engine.</p>
+      </aside>
+    </section>
+
+    <footer>BUILT FOR THE FUN ZONE <span>·</span> <a href="https://github.com/soni-dishasoni">GITHUB / SONI-DISHASONI</a></footer>
+  </main>
+  <script type="module" src="./script.js"></script>
+</body>
+</html>
