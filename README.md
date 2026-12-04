@@ -89,7 +89,7 @@ Take a break and play a game of chess. The browser-based game supports legal mov
 
 <div align="center">
 
-[**OPEN THE CHESS ARENA →**](https://soni-dishasoni.github.io/soni-dishasoni/chess/)
+[**OPEN THE CHESS ARENA →**](https://soni-dishasoni.github.io/soni-dishasoni/disha-github-profile-starter/chess/)
 
 </div>
 
